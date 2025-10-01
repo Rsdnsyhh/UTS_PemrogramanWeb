@@ -27,7 +27,7 @@ body {
     transition: margin-left 0.4s ease;
 }
 
-/* === Class untuk Ketinggian Viewport (Untuk kerapian frame) === */
+/* === Class untuk Ketinggian Viewport === */
 .full-height {
     min-height: 100vh;
     display: flex;
