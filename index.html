@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Rusdiansyah</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+    <button id="mobile-nav-toggle" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <aside id="sidebar">
+        <div class="sidebar-profile">
+            <img src="foto-profil.jpg" alt="Foto profil Anda" class="profile-img">
+            <h1 class="profile-name">Rusdiansyah</h1>
+            <div class="social-links">
+                <a href="https://www.instagram.com/rsdnsyhh_?igsh=aDhrZW90ZW9vdGY0" target="_blank" title="Instagram" aria-label="Lihat profil Instagram saya"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:rsdnsyhh@gmail.com" title="Email" aria-label="Kirim email ke saya"><i class="fas fa-envelope"></i></a>
+                <a href="https://t.me/rsdnsyhh" target="_blank" title="Telegram" aria-label="Hubungi saya di Telegram"><i class="fab fa-telegram"></i></a>
+                <a href="https://wa.me/6282148699022" target="_blank" title="WhatsApp" aria-label="Hubungi saya di WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> <span>Home</span></a></li>
+                <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> <span>About</span></a></li>
+                <li><a href="#skills" class="nav-link"><i class="fa-solid fa-code"></i> <span>Skills</span></a></li>
+                <li><a href="#project" class="nav-link"><i class="fa-solid fa-briefcase"></i> <span>Project</span></a></li>
+                <li><a href="#sertifikat" class="nav-link"><i class="fa-solid fa-award"></i> <span>Sertifikat</span></a></li>
+                <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> <span>Contact</span></a></li>
+            </ul>
+        </nav>
+        <footer class="sidebar-footer">
+            &copy; 2025 Rusdiansyah.
+        </footer>
+    </aside>
+
+    <main id="main-content">
+        <section id="home" class="main-section full-height">
+            <div class="hero-content">
+                <h1 class="hero-title">Selamat Datang di profileku</h1>
+                <p class="subtitle gradient-text animate-on-scroll" style="--animation-delay: 1.2s;">Halo, aku Rusdy. Membuat ide digital Anda jadi kenyataan. Let's code!</p>
+            </div>
+        </section>
+
+        <section id="about" class="main-section content-section full-height">
+            <div class="section-title animate-on-scroll">
+                <h2 class="gradient-text">About Me</h2>
+            </div>
+            <div class="about-content animate-on-scroll" style="--animation-delay: 0.2s;">
+                <div class="about-text">
+                    <h3 class="gradient-text">Deskripsi Diri</h3>
+                    <p>
+                       Hai, saya Rusdiansyah! Saat ini saya sedang menempuh studi di jurusan Informatika, Universitas Mulawarman, dan semakin tertarik dengan dunia pemrograman web serta desain. Selama perjalanan akademis saya, saya terus mengasah kemampuan dan memperdalam pemahaman di bidang ini. Profil saya ini menggambarkan proses belajar yang saya jalani serta bahasa pemrograman yang saya kuasai, yang saya gunakan untuk mengembangkan berbagai solusi dan ide digital yang kreatif dan efektif.
+                    </p>
+                </div>
+                <div class="about-details">
+                    <h3 class="gradient-text">Detail Pribadi</h3>
+                    <ul>
+                        <li><strong>Nama Lengkap:</strong> <span>Rusdiansyah</span></li>
+                        <li><strong>Tempat, Tgl Lahir:</strong> <span>Long Pahangai, 18 Oktober 2006</span></li>
+                        <li><strong>Alamat:</strong> <span>Long Pahangai II, Kalimantan Timur</span></li>
+                        <li><strong>Email:</strong> <span>rsdnsyhh@gmail.com</span></li>
+                        <li><strong>No. Telepon:</strong> <span>+62 821-4869-9022</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="main-section content-section">
+            <div class="section-title animate-on-scroll">
+                <h2 class="gradient-text"><i class="fa-solid fa-code icon-skill-title"></i> Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item animate-on-scroll" data-tilt style="--animation-delay: 0.1s;">
+                    <i class="fas fa-file-code skill-icon" style="color: #00599C;"></i> 
+                    <p>C++</p>
+                </div>
+                <div class="skill-item animate-on-scroll" data-tilt style="--animation-delay: 0.2s;">
+                    <i class="fab fa-python skill-icon" style="color: #3776AB;"></i>
+                    <p>Python</p>
+                </div>
+                <div class="skill-item animate-on-scroll" data-tilt style="--animation-delay: 0.3s;">
+                    <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                    <p>HTML</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="project" class="main-section content-section">
+            <div class="section-title animate-on-scroll">
+                <h2 class="gradient-text"><i class="fa-solid fa-list-check icon-project-title"></i> Project Saya</h2>
+            </div>
+            <div class="project-grid">
+                <div class="project-item animate-on-scroll" data-tilt style="--animation-delay: 0.1s;">
+                    <h3 class="gradient-text">Sistem Sewa Alat Outdoor & Camping</h3>
+                    <p class="description">Proyek Website responsif untuk manajemen penyewaan alat outdoor dan camping, dibuat menggunakan HTML, CSS, dan JavaScript murni.</p>
+                    <a href="https://rsdnsyhh.github.io/praktikum_web/" target="_blank" class="project-btn">Lihat Website <i class="fa-solid fa-globe"></i></a>
+                    <a href="https://github.com/Rsdnsyhh/praktikum_web" target="_blank" class="project-btn project-btn-secondary">Lihat GitHub <i class="fab fa-github"></i></a>
+                </div>
+                <div class="project-item animate-on-scroll" data-tilt style="--animation-delay: 0.2s;">
+                    <h3 class="gradient-text">Proyek Akhir APL (C++)</h3>
+                    <p class="description">Aplikasi konsol sederhana (CRUD) untuk manajemen data. Proyek akhir mata kuliah yang dikembangkan menggunakan bahasa pemrograman C++.</p>
+                    <a href="https://github.com/Rsdnsyhh/Proyek-Akhir-APL/tree/main/A1-WALID-PROYEK" target="_blank" class="project-btn">Lihat GitHub <i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sertifikat" class="main-section content-section">
+            <div class="section-title animate-on-scroll">
+                <h2 class="gradient-text"><i class="fa-solid fa-graduation-cap icon-sertif-title"></i> Sertifikat</h2>
+            </div>
+            <div class="sertifikat-grid">
+                <div class="sertifikat-item animate-on-scroll" data-tilt style="--animation-delay: 0.1s;">
+                    <i class="fa-solid fa-medal sertif-icon"></i>
+                    <h3 class="gradient-text">Sertifikat Python</h3>
+                    <p class="sertif-detail">Diberikan oleh Dicoding</p>
+                    <p class="sertif-detail">Didapat pada tanggal 16 November 2024</p>
+                    <a href="URL_SERTIFIKAT_PYTHON.pdf" target="_blank" class="sertif-btn">Lihat Sertifikat</a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="main-section content-section full-height">
+            <div class="section-title contact-header animate-on-scroll">
+                <h2 class="gradient-text"><i class="fa-solid fa-envelope icon-contact-title"></i> Hubungi Saya</h2>
+            </div>
+            
+            <p class="contact-subtitle animate-on-scroll" style="--animation-delay: 0.2s;">Tertarik untuk kolaborasi atau memiliki pertanyaan? Hubungi saya melalui media sosial di samping atau kirimkan pesan langsung di bawah ini.</p>
+            
+            <div class="contact-container animate-on-scroll" style="--animation-delay: 0.4s;">
+                <form action="mailto:rsdnsyhh@gmail.com" method="POST" enctype="text/plain" class="contact-form">
+                    <input type="text" name="Nama" placeholder="Nama Anda" required class="contact-input">
+                    <input type="email" name="Email" placeholder="Email Anda" required class="contact-input">
+                    <textarea name="Pesan" placeholder="Pesan Anda" rows="6" required class="contact-input textarea"></textarea>
+                    
+                    <button type="submit" class="submit-btn">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
